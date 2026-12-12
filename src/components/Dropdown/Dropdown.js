@@ -1,8 +1,9 @@
 import React from "react";
-import { FiMail, FiTerminal, FiX } from "react-icons/fi";
+import { FiMail, FiX } from "react-icons/fi";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { useLanguage } from "../../context/LanguageContext";
 import { getPortfolioContent, profile } from "../../data/portfolioData";
+import BrandSymbol from "../BrandSymbol";
 import "../Header/Header.css";
 
 export default function Dropdown({ isOpen, toggle }) {
@@ -22,8 +23,8 @@ export default function Dropdown({ isOpen, toggle }) {
       <div>
         <div className="mobile-drawer-top">
           <div className="brand-lockup">
-            <span className="brand-symbol-box" style={{ color: "#22C55E" }}>
-              <FiTerminal size={20} />
+            <span className="brand-symbol-box">
+              <BrandSymbol size={22} />
             </span>
             <span className="brand-text-col">
               <span className="brand-name">{profile.name}</span>
@@ -69,7 +70,7 @@ export default function Dropdown({ isOpen, toggle }) {
               className="mobile-drawer-link"
             >
               <span>{item.label}</span>
-              <span style={{ color: "#22C55E", fontSize: "0.875rem" }}>→</span>
+              <span style={{ color: "#38A39D", fontSize: "0.875rem" }}>→</span>
             </button>
           ))}
         </nav>
@@ -93,7 +94,7 @@ export default function Dropdown({ isOpen, toggle }) {
             className="btn-slate"
             style={{ flex: 1 }}
           >
-            <FaLinkedin color="#0284C7" /> LinkedIn
+            <FaLinkedin color="#38A39D" /> LinkedIn
           </a>
           <a
             href={profile.github}

@@ -1,148 +1,106 @@
 .activity-section {
   position: relative;
-  background-color: #0B132B;
+  padding: 5.5rem 0;
+  background-color: rgba(21, 27, 28, 0.42);
 }
 
 .activity-header {
-  text-align: center;
+  text-align: left;
   max-width: 680px;
-  margin: 0 auto 3rem;
+  margin: 0 0 2.75rem;
 }
 
 .activity-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 1.5rem;
-  margin-bottom: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
 }
 
 .activity-card {
   position: relative;
-  background: rgba(15, 23, 42, 0.82);
-  border: 1px solid rgba(30, 41, 59, 0.9);
-  border-radius: 1rem;
-  padding: 1.75rem;
+  background: var(--bg-slate);
+  border: 1px solid var(--border-slate);
+  border-radius: 10px;
+  padding: 1.6rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   overflow: hidden;
-  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  transition: border-color 0.2s ease;
 }
 
 .activity-card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(34, 197, 94, 0.4);
-  box-shadow: 0 14px 34px -10px rgba(0, 0, 0, 0.6);
+  border-color: rgba(56, 163, 157, 0.45);
 }
 
+/* Remove v1 diffuse neon glows */
 .activity-card-glow {
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 140px;
-  height: 140px;
-  border-radius: 9999px;
-  filter: blur(55px);
-  pointer-events: none;
-  opacity: 0.18;
-}
-
-.duo-glow {
-  background: #58CC02;
-}
-
-.git-glow {
-  background: #22C55E;
-}
-
-.in-glow {
-  background: #0A66C2;
+  display: none;
 }
 
 .activity-card-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.2rem;
 }
 
 .activity-badge {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  padding: 0.35rem 0.75rem;
-  border-radius: 9999px;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.03em;
+  gap: 0.4rem;
+  padding: 0.28rem 0.62rem;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 
-.duo-badge {
-  background: rgba(88, 204, 2, 0.14);
-  color: #79dd1c;
-  border: 1px solid rgba(88, 204, 2, 0.35);
-}
-
+.duo-badge,
 .git-badge {
-  background: rgba(34, 197, 94, 0.14);
-  color: #22c55e;
-  border: 1px solid rgba(34, 197, 94, 0.35);
+  background: var(--accent-tint);
+  color: var(--accent-olive);
+  border: 1px solid var(--accent-tint-border);
 }
 
 .in-badge {
-  background: rgba(10, 102, 194, 0.16);
-  color: #38bdf8;
-  border: 1px solid rgba(10, 102, 194, 0.4);
+  background: #132233;
+  color: #5B9BD5;
+  border: 1px solid #223D59;
 }
 
 .live-dot-wrap {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  font-size: 0.75rem;
-  color: #94a3b8;
-  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
 }
 
 .live-dot {
-  width: 8px;
-  height: 8px;
+  width: 6px;
+  height: 6px;
   border-radius: 9999px;
-  animation: pulse-dot 2s infinite;
 }
 
-.duo-dot {
-  background-color: #58cc02;
-  box-shadow: 0 0 8px #58cc02;
-}
-
+.duo-dot,
 .git-dot {
-  background-color: #22c55e;
-  box-shadow: 0 0 8px #22c55e;
+  background-color: var(--accent-olive);
 }
 
 .in-dot {
-  background-color: #38bdf8;
-  box-shadow: 0 0 8px #38bdf8;
-}
-
-@keyframes pulse-dot {
-  0%, 100% {
-    opacity: 1;
-    transform: scale(1);
-  }
-  50% {
-    opacity: 0.4;
-    transform: scale(0.85);
-  }
+  background-color: #5B9BD5;
 }
 
 .activity-card-content {
   flex-grow: 1;
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
+  gap: 1.1rem;
 }
 
 .activity-profile-line {
@@ -153,21 +111,22 @@
 
 .duo-avatar-frame {
   position: relative;
-  width: 48px;
-  height: 48px;
-  border-radius: 9999px;
-  background: rgba(88, 204, 2, 0.15);
-  border: 2px solid rgba(88, 204, 2, 0.4);
+  width: 46px;
+  height: 46px;
+  border-radius: 8px;
+  background: var(--bg-deep);
+  border: 1px solid var(--border-slate);
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: visible;
+  flex-shrink: 0;
 }
 
 .duo-avatar-img {
-  width: 44px;
-  height: 44px;
-  border-radius: 9999px;
+  width: 42px;
+  height: 42px;
+  border-radius: 6px;
   object-fit: cover;
 }
 
@@ -175,64 +134,68 @@
   position: absolute;
   bottom: -4px;
   right: -4px;
-  font-size: 0.85rem;
-  background: #0f172a;
-  border-radius: 9999px;
+  font-size: 0.8rem;
+  background: var(--bg-obsidian);
+  border: 1px solid var(--border-slate);
+  border-radius: 4px;
   padding: 1px 3px;
   line-height: 1;
 }
 
 .git-avatar-img {
-  width: 48px;
-  height: 48px;
-  border-radius: 9999px;
-  border: 2px solid rgba(34, 197, 94, 0.4);
+  width: 46px;
+  height: 46px;
+  border-radius: 8px;
+  border: 1px solid var(--border-slate);
   object-fit: cover;
+  flex-shrink: 0;
 }
 
 .in-avatar-wrap {
-  width: 48px;
-  height: 48px;
-  border-radius: 9999px;
-  background: rgba(10, 102, 194, 0.15);
-  border: 2px solid rgba(10, 102, 194, 0.4);
+  width: 46px;
+  height: 46px;
+  border-radius: 8px;
+  background: #132233;
+  border: 1px solid #223D59;
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
 }
 
 .activity-card-title {
-  font-size: 1.05rem;
+  font-family: var(--font-display);
+  font-size: 1rem;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--text-primary);
   margin: 0;
 }
 
 .activity-card-sub {
-  font-size: 0.8rem;
-  color: #94a3b8;
+  font-size: 0.76rem;
+  color: var(--text-muted);
   margin: 0.15rem 0 0;
-  font-family: "JetBrains Mono", monospace;
+  font-family: var(--font-mono);
 }
 
 /* Duolingo Streak Highlight */
 .duo-streak-highlight {
   display: flex;
   align-items: center;
-  gap: 1rem;
-  padding: 1rem 1.15rem;
-  border-radius: 0.75rem;
-  background: linear-gradient(135deg, rgba(88, 204, 2, 0.12) 0%, rgba(15, 23, 42, 0.9) 100%);
-  border: 1px solid rgba(88, 204, 2, 0.3);
+  gap: 0.9rem;
+  padding: 0.9rem 1rem;
+  border-radius: 8px;
+  background: var(--bg-deep);
+  border: 1px solid var(--border-slate);
 }
 
 .duo-streak-icon {
-  width: 46px;
-  height: 46px;
-  border-radius: 0.65rem;
-  background: rgba(255, 150, 0, 0.18);
-  border: 1px solid rgba(255, 150, 0, 0.4);
-  color: #ff9600;
+  width: 42px;
+  height: 42px;
+  border-radius: 6px;
+  background: var(--accent-tint);
+  border: 1px solid var(--accent-tint-border);
+  color: var(--accent-olive);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -240,30 +203,30 @@
 }
 
 .duo-streak-val {
-  font-size: 1.75rem;
-  font-weight: 800;
-  color: #ffffff;
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--text-primary);
   line-height: 1.1;
-  font-family: "JetBrains Mono", monospace;
+  font-family: var(--font-mono);
 }
 
 .duo-streak-unit {
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: #84cc16;
-  margin-left: 0.25rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--accent-olive);
+  margin-left: 0.2rem;
 }
 
 .duo-streak-caption {
-  font-size: 0.75rem;
-  color: #94a3b8;
-  margin-top: 0.25rem;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
 }
 
 .activity-stats-row {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 0.75rem;
+  gap: 0.65rem;
 }
 
 .activity-stats-row.three-col {
@@ -271,31 +234,32 @@
 }
 
 .activity-stat-box {
-  background: rgba(11, 19, 43, 0.6);
-  border: 1px solid rgba(30, 41, 59, 0.75);
-  border-radius: 0.65rem;
-  padding: 0.75rem 0.85rem;
+  background: var(--bg-deep);
+  border: 1px solid var(--border-slate);
+  border-radius: 6px;
+  padding: 0.7rem 0.8rem;
   display: flex;
   flex-direction: column;
   gap: 0.2rem;
 }
 
 .activity-stat-label {
-  font-size: 0.7rem;
-  color: #94a3b8;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--text-muted);
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
 }
 
 .activity-stat-num {
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: #ffffff;
-  font-family: "JetBrains Mono", monospace;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-family: var(--font-mono);
 }
 
 .duo-accent {
-  color: #84cc16;
+  color: var(--accent-olive);
   display: inline-flex;
   align-items: center;
 }
@@ -306,11 +270,11 @@
   flex-direction: column;
   gap: 0.45rem;
   padding: 0.85rem 0.95rem;
-  border-radius: 0.65rem;
-  background: rgba(11, 19, 43, 0.5);
-  border: 1px solid rgba(30, 41, 59, 0.7);
+  border-radius: 6px;
+  background: var(--bg-deep);
+  border: 1px solid var(--border-slate);
   font-size: 0.78rem;
-  color: #94a3b8;
+  color: var(--text-muted);
 }
 
 .git-extra-line {
@@ -320,34 +284,37 @@
 }
 
 .git-extra-line strong {
-  color: #e2e8f0;
+  color: var(--text-primary);
+  font-weight: 500;
 }
 
 /* LinkedIn Role Box */
 .in-role-box {
-  background: rgba(11, 19, 43, 0.55);
-  border: 1px solid rgba(30, 41, 59, 0.75);
-  border-radius: 0.65rem;
-  padding: 0.95rem 1rem;
+  background: var(--bg-deep);
+  border: 1px solid var(--border-slate);
+  border-radius: 6px;
+  padding: 0.9rem 1rem;
 }
 
 .in-role-title {
-  font-size: 0.95rem;
+  font-family: var(--font-display);
+  font-size: 0.925rem;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--text-primary);
 }
 
 .in-company-title {
-  font-size: 0.8rem;
-  color: #38bdf8;
+  font-size: 0.78rem;
+  color: #5B9BD5;
+  font-weight: 500;
   margin-top: 0.15rem;
 }
 
 .in-role-desc {
   font-size: 0.78rem;
-  color: #94a3b8;
-  margin: 0.55rem 0 0;
-  line-height: 1.45;
+  color: var(--text-muted);
+  margin: 0.5rem 0 0;
+  line-height: 1.5;
 }
 
 .in-pills-row {
@@ -357,92 +324,76 @@
 }
 
 .in-pill {
-  font-size: 0.7rem;
-  font-weight: 600;
-  padding: 0.25rem 0.55rem;
-  border-radius: 9999px;
-  background: rgba(15, 23, 42, 0.9);
-  border: 1px solid rgba(30, 41, 59, 0.9);
-  color: #cbd5e1;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  padding: 0.24rem 0.55rem;
+  border-radius: 4px;
+  background: var(--bg-deep);
+  border: 1px solid var(--border-slate);
+  color: var(--text-secondary);
 }
 
-/* Activity Button */
+/* Activity Button (6px radius, restrained hover) */
 .activity-card-btn {
-  margin-top: 1.25rem;
+  margin-top: 1.2rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.55rem;
-  padding: 0.75rem 1.15rem;
-  border-radius: 0.65rem;
-  font-size: 0.85rem;
+  gap: 0.45rem;
+  padding: 0.7rem 1rem;
+  border-radius: 6px;
+  font-size: 0.83rem;
   font-weight: 600;
   text-decoration: none;
-  transition: all 0.2s ease;
+  background: var(--bg-deep);
+  color: var(--text-primary);
+  border: 1px solid var(--border-slate);
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
-.duo-btn {
-  background: rgba(88, 204, 2, 0.14);
-  color: #79dd1c;
-  border: 1px solid rgba(88, 204, 2, 0.35);
-}
-
-.duo-btn:hover {
-  background: #58cc02;
-  color: #0b132b;
-}
-
-.git-btn {
-  background: rgba(34, 197, 94, 0.12);
-  color: #22c55e;
-  border: 1px solid rgba(34, 197, 94, 0.35);
-}
-
+.duo-btn:hover,
 .git-btn:hover {
-  background: #22c55e;
-  color: #0b132b;
-}
-
-.in-btn {
-  background: rgba(10, 102, 194, 0.15);
-  color: #38bdf8;
-  border: 1px solid rgba(10, 102, 194, 0.4);
+  background: var(--accent-olive);
+  border-color: var(--accent-olive);
+  color: var(--text-on-accent);
 }
 
 .in-btn:hover {
-  background: #0a66c2;
-  color: #ffffff;
+  background: #5B9BD5;
+  border-color: #5B9BD5;
+  color: #08111A;
 }
 
-/* Trailhead - Discreto abaixo dos cards */
+/* Trailhead Strip */
 .trailhead-strip {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1.25rem;
-  padding: 1.15rem 1.5rem;
-  border-radius: 0.85rem;
-  background: rgba(15, 23, 42, 0.65);
-  border: 1px solid rgba(30, 41, 59, 0.8);
+  padding: 1.15rem 1.45rem;
+  border-radius: 10px;
+  background: var(--bg-slate);
+  border: 1px solid var(--border-slate);
   transition: border-color 0.2s ease;
 }
 
 .trailhead-strip:hover {
-  border-color: rgba(0, 161, 224, 0.45);
+  border-color: rgba(56, 163, 157, 0.45);
 }
 
 .trailhead-strip-left {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 0.95rem;
 }
 
 .trailhead-icon-box {
-  width: 42px;
-  height: 42px;
-  border-radius: 0.6rem;
-  background: rgba(0, 161, 224, 0.12);
-  border: 1px solid rgba(0, 161, 224, 0.3);
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  background: var(--bg-deep);
+  border: 1px solid var(--border-slate);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -452,53 +403,55 @@
 .trailhead-title-row {
   display: flex;
   align-items: center;
-  gap: 0.65rem;
+  gap: 0.6rem;
   flex-wrap: wrap;
 }
 
 .trailhead-badge {
-  font-size: 0.68rem;
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
-  padding: 0.2rem 0.55rem;
-  border-radius: 9999px;
-  background: rgba(0, 161, 224, 0.14);
-  color: #38bdf8;
-  border: 1px solid rgba(0, 161, 224, 0.3);
+  letter-spacing: 0.05em;
+  padding: 0.18rem 0.5rem;
+  border-radius: 4px;
+  background: var(--accent-tint);
+  color: var(--accent-olive);
+  border: 1px solid var(--accent-tint-border);
 }
 
 .trailhead-title {
+  font-family: var(--font-display);
   font-size: 0.95rem;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--text-primary);
 }
 
 .trailhead-desc {
   font-size: 0.8rem;
-  color: #94a3b8;
+  color: var(--text-muted);
   margin: 0.2rem 0 0;
 }
 
 .trailhead-link-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.4rem;
   font-size: 0.82rem;
   font-weight: 600;
-  color: #38bdf8;
+  color: var(--text-primary);
   text-decoration: none;
   padding: 0.55rem 0.95rem;
-  border-radius: 0.55rem;
-  background: rgba(0, 161, 224, 0.1);
-  border: 1px solid rgba(0, 161, 224, 0.25);
+  border-radius: 6px;
+  background: var(--bg-deep);
+  border: 1px solid var(--border-slate);
   white-space: nowrap;
-  transition: all 0.2s ease;
+  transition: border-color 0.2s ease, color 0.2s ease;
 }
 
 .trailhead-link-btn:hover {
-  background: rgba(0, 161, 224, 0.22);
-  color: #ffffff;
+  border-color: rgba(56, 163, 157, 0.5);
+  color: var(--accent-olive);
 }
 
 @media (max-width: 768px) {
@@ -511,4 +464,3 @@
     justify-content: center;
   }
 }
-

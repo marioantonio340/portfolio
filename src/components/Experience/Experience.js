@@ -44,7 +44,7 @@ export default function Experience() {
                       <h3 className="timeline-role">{exp.role}</h3>
                       <p className="timeline-org">
                         {exp.organization} •{" "}
-                        <span style={{ color: "#94A3B8", fontWeight: 400 }}>
+                        <span style={{ color: "#95A3A6", fontWeight: 400 }}>
                           {exp.location}
                         </span>
                       </p>

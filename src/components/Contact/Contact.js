@@ -43,7 +43,7 @@ export default function Contact() {
                   rel="noopener noreferrer"
                   className="btn-slate"
                 >
-                  <FaLinkedin size={16} color="#0284C7" />
+                  <FaLinkedin size={16} color="#38A39D" />
                   {contact.connectLinkedIn}
                 </a>
               </div>
@@ -52,11 +52,12 @@ export default function Contact() {
             <div className="contact-card">
               <p
                 style={{
-                  fontSize: "0.75rem",
-                  fontWeight: 600,
+                  fontFamily: "var(--font-mono)",
+                  fontSize: "0.7rem",
+                  fontWeight: 500,
                   textTransform: "uppercase",
                   letterSpacing: "0.08em",
-                  color: "#22C55E",
+                  color: "#38A39D",
                   marginBottom: "0.65rem",
                 }}
               >
@@ -91,10 +92,10 @@ export default function Contact() {
                   className="contact-channel-link"
                 >
                   <span className="contact-channel-left">
-                    <FaLinkedin size={17} color="#0284C7" />
+                    <FaLinkedin size={16} color="#38A39D" />
                     <span>linkedin.com/in/mariofernandes340</span>
                   </span>
-                  <FiArrowUpRight size={15} color="#22C55E" />
+                  <FiArrowUpRight size={15} color="#38A39D" />
                 </a>
 
                 <a
@@ -104,15 +105,15 @@ export default function Contact() {
                   className="contact-channel-link"
                 >
                   <span className="contact-channel-left">
-                    <FaGithub size={17} color="#F8FAFC" />
+                    <FaGithub size={16} color="#F2F5F5" />
                     <span>github.com/marioantonio340</span>
                   </span>
-                  <FiArrowUpRight size={15} color="#22C55E" />
+                  <FiArrowUpRight size={15} color="#38A39D" />
                 </a>
 
                 <div className="contact-channel-link" style={{ cursor: "default" }}>
                   <span className="contact-channel-left">
-                    <FiMapPin size={16} color="#22C55E" />
+                    <FiMapPin size={15} color="#38A39D" />
                     <span>{content.location}</span>
                   </span>
                 </div>

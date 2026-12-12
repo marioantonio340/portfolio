@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from "react";
-import { FiMail, FiMenu, FiTerminal, FiX } from "react-icons/fi";
+import { FiArrowUpRight, FiMenu, FiX } from "react-icons/fi";
 import { useLanguage } from "../../context/LanguageContext";
 import { getPortfolioContent, profile } from "../../data/portfolioData";
+import BrandSymbol from "../BrandSymbol";
 import "./Header.css";
 
 function LanguageToggle({ lang, setLang }) {
@@ -59,8 +60,8 @@ export default function Header({ isOpen, toggle, closeMenu }) {
             className="brand-lockup"
             aria-label={profile.name}
           >
-            <span className="brand-symbol-box" style={{ color: "#22C55E" }}>
-              <FiTerminal size={20} />
+            <span className="brand-symbol-box">
+              <BrandSymbol size={22} />
             </span>
             <span className="brand-text-col">
               <span className="brand-name">{profile.name}</span>
@@ -87,8 +88,8 @@ export default function Header({ isOpen, toggle, closeMenu }) {
               onClick={() => scrollToSection("contato")}
               className="header-cta"
             >
-              <FiMail size={15} />
               {content.nav.cta}
+              <FiArrowUpRight size={15} />
             </button>
           </div>
 

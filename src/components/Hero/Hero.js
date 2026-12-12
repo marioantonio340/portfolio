@@ -90,7 +90,7 @@ export default function Hero() {
                   rel="noopener noreferrer"
                   className="btn-slate"
                 >
-                  <FaLinkedin size={17} color="#0284C7" />
+                  <FaLinkedin size={16} color="#38A39D" />
                   LinkedIn
                 </a>
 
@@ -138,7 +138,7 @@ export default function Hero() {
                       {content.role} @ {profile.company}
                     </p>
                     <p className="hero-card-loc">
-                      <FiMapPin size={12} color="#22C55E" />
+                      <FiMapPin size={12} color="#38A39D" />
                       {content.location}
                     </p>
                   </div>
@@ -166,14 +166,14 @@ export default function Hero() {
 
                 <div className="hero-card-footer">
                   <span style={{ display: "inline-flex", alignItems: "center", gap: "0.4rem" }}>
-                    <FiCheckCircle size={14} color="#22C55E" />
+                    <FiCheckCircle size={14} color="#38A39D" />
                     {content.hero.card.footerBadge}
                   </span>
                   <a
                     href={profile.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    style={{ color: "#22C55E", fontWeight: 600 }}
+                    style={{ color: "#38A39D", fontWeight: 600, fontFamily: "var(--font-mono)", fontSize: "0.72rem" }}
                   >
                     github.com/{profile.githubUsername} →
                   </a>

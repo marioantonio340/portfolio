@@ -28,7 +28,7 @@ export default function ProjectCard({ project, repoMeta, labels }) {
               </span>
             )}
             {language && (
-              <span className="project-subtitle-pill" style={{ color: "#84CC16" }}>
+              <span className="project-subtitle-pill" style={{ color: "#38A39D" }}>
                 <FiCode size={11} style={{ display: "inline", marginRight: 4 }} />
                 {language}
               </span>

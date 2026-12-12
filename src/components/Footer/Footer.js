@@ -1,8 +1,9 @@
 import React from "react";
-import { FiMail, FiMapPin, FiTerminal } from "react-icons/fi";
+import { FiMail, FiMapPin } from "react-icons/fi";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { useLanguage } from "../../context/LanguageContext";
 import { getPortfolioContent, profile } from "../../data/portfolioData";
+import BrandSymbol from "../BrandSymbol";
 
 export default function Footer() {
   const { lang } = useLanguage();
@@ -21,10 +22,10 @@ export default function Footer() {
   return (
     <footer
       style={{
-        backgroundColor: "#080E20",
-        borderTop: "1px solid rgba(30, 41, 59, 0.85)",
+        backgroundColor: "#0B0F10",
+        borderTop: "1px solid #222C2E",
         padding: "3.75rem 0 2.5rem",
-        color: "#94A3B8",
+        color: "#95A3A6",
         fontSize: "0.875rem",
       }}
     >
@@ -40,8 +41,8 @@ export default function Footer() {
           {/* Brand */}
           <div style={{ display: "flex", flexDirection: "column", gap: "0.85rem" }}>
             <div className="brand-lockup">
-              <span className="brand-symbol-box" style={{ color: "#22C55E" }}>
-                <FiTerminal size={20} />
+              <span className="brand-symbol-box">
+                <BrandSymbol size={22} />
               </span>
               <span className="brand-text-col">
                 <span className="brand-name">{profile.name}</span>
@@ -57,7 +58,7 @@ export default function Footer() {
                 gap: "0.4rem",
               }}
             >
-              <FiMapPin size={14} color="#22C55E" />
+              <FiMapPin size={14} color="#38A39D" />
               {content.location}
             </p>
           </div>
@@ -66,11 +67,12 @@ export default function Footer() {
           <div>
             <h4
               style={{
-                fontSize: "0.75rem",
-                fontWeight: 700,
+                fontFamily: "var(--font-mono)",
+                fontSize: "0.7rem",
+                fontWeight: 500,
                 textTransform: "uppercase",
                 letterSpacing: "0.08em",
-                color: "#ffffff",
+                color: "#F2F5F5",
                 marginBottom: "0.9rem",
               }}
             >
@@ -82,7 +84,7 @@ export default function Footer() {
                   <button
                     type="button"
                     onClick={() => scrollTo(link.id)}
-                    style={{ color: "#94A3B8" }}
+                    style={{ color: "#95A3A6" }}
                   >
                     {link.label}
                   </button>
@@ -95,11 +97,12 @@ export default function Footer() {
           <div>
             <h4
               style={{
-                fontSize: "0.75rem",
-                fontWeight: 700,
+                fontFamily: "var(--font-mono)",
+                fontSize: "0.7rem",
+                fontWeight: 500,
                 textTransform: "uppercase",
                 letterSpacing: "0.08em",
-                color: "#ffffff",
+                color: "#F2F5F5",
                 marginBottom: "0.9rem",
               }}
             >
@@ -108,9 +111,9 @@ export default function Footer() {
             <div style={{ display: "flex", flexDirection: "column", gap: "0.65rem" }}>
               <a
                 href={`mailto:${profile.email}`}
-                style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem" }}
+                style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", color: "#F2F5F5" }}
               >
-                <FiMail size={15} color="#22C55E" />
+                <FiMail size={15} color="#38A39D" />
                 {profile.email}
               </a>
               <a
@@ -119,7 +122,7 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem" }}
               >
-                <FaLinkedin size={15} color="#0284C7" />
+                <FaLinkedin size={15} color="#38A39D" />
                 LinkedIn
               </a>
               <a
@@ -128,7 +131,7 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem" }}
               >
-                <FaGithub size={15} color="#F8FAFC" />
+                <FaGithub size={15} color="#38A39D" />
                 GitHub
               </a>
             </div>
@@ -138,14 +141,14 @@ export default function Footer() {
         <div
           style={{
             paddingTop: "1.75rem",
-            borderTop: "1px solid rgba(30, 41, 59, 0.85)",
+            borderTop: "1px solid #222C2E",
             display: "flex",
             flexWrap: "wrap",
             alignItems: "center",
             justifyContent: "space-between",
             gap: "1rem",
-            fontSize: "0.78rem",
-            color: "#64748B",
+            fontSize: "0.76rem",
+            color: "#768689",
           }}
         >
           <p>

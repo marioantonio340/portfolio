@@ -255,14 +255,14 @@ export default function LiveActivity() {
               {/* GitHub Streak / Highlights */}
               <div className="git-extra-info">
                 <div className="git-extra-line">
-                  <FiZap size={13} color="#22C55E" />
+                  <FiZap size={13} color="#38A39D" />
                   <span>
                     {lang === "en" ? "Focus:" : "Foco:"}{" "}
                     <strong>TypeScript • Node.js • React • Docker</strong>
                   </span>
                 </div>
                 <div className="git-extra-line">
-                  <FiGlobe size={13} color="#0284C7" />
+                  <FiGlobe size={13} color="#38A39D" />
                   <span>
                     {lang === "en"
                       ? "Enterprise and open-source shipping"
@@ -301,7 +301,7 @@ export default function LiveActivity() {
             <div className="activity-card-content">
               <div className="activity-profile-line">
                 <div className="in-avatar-wrap">
-                  <FaLinkedin size={28} color="#0A66C2" />
+                  <FaLinkedin size={24} color="#5B9BD5" />
                 </div>
                 <div>
                   <h3 className="activity-card-title">{profile.name}</h3>
@@ -347,7 +347,7 @@ export default function LiveActivity() {
         <div className="trailhead-strip">
           <div className="trailhead-strip-left">
             <span className="trailhead-icon-box">
-              <SiSalesforce size={22} color="#00A1E0" />
+              <SiSalesforce size={20} color="#38A39D" />
             </span>
             <div>
               <div className="trailhead-title-row">

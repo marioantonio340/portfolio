@@ -10,16 +10,16 @@ const StyledIconButton = styled(IconButton)`
   bottom: 24px;
   right: 24px;
   z-index: 45;
-  background-color: #0F172A !important;
-  border: 1px solid rgba(34, 197, 94, 0.4) !important;
-  box-shadow: 0 10px 25px -8px rgba(2, 6, 23, 0.9);
-  transition: transform 0.2s ease, background-color 0.2s ease !important;
+  border-radius: 6px !important;
+  background-color: #151B1C !important;
+  border: 1px solid #222C2E !important;
+  transition: border-color 0.2s ease, background-color 0.2s ease !important;
 
   &:hover {
-    background-color: #22C55E !important;
-    transform: translateY(-2px);
+    background-color: #38A39D !important;
+    border-color: #38A39D !important;
     svg {
-      color: #0B132B !important;
+      color: #081312 !important;
     }
   }
 `;
@@ -47,7 +47,7 @@ export default function ScrollToTop() {
   return (
     <Tooltip title={scrollToTop} placement="left">
       <StyledIconButton size="medium" aria-label={scrollToTop} onClick={handleClick}>
-        <MdKeyboardArrowUp size={26} color="#22C55E" />
+        <MdKeyboardArrowUp size={24} color="#38A39D" />
       </StyledIconButton>
     </Tooltip>
   );

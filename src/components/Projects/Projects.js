@@ -89,10 +89,10 @@ export default function Projects() {
 
         <div className="projects-github-footer">
           <div>
-            <p style={{ fontWeight: 700, color: "#ffffff", fontSize: "0.95rem" }}>
+            <p style={{ fontWeight: 700, color: "#F2F5F5", fontSize: "0.95rem", fontFamily: "var(--font-display)" }}>
               {projects.moreCodeTitle}
             </p>
-            <p style={{ color: "#94A3B8", fontSize: "0.85rem", marginTop: "0.2rem" }}>
+            <p style={{ color: "#95A3A6", fontSize: "0.85rem", marginTop: "0.2rem" }}>
               {projects.moreCodeDescPrefix}
               {publicRepoCount} {projects.moreCodeDescSuffix}
             </p>
@@ -107,7 +107,7 @@ export default function Projects() {
           >
             <FaGithub size={16} />
             github.com/{profile.githubUsername}
-            <FiArrowUpRight size={15} color="#22C55E" />
+            <FiArrowUpRight size={15} color="#38A39D" />
           </a>
         </div>
       </div>

@@ -19,29 +19,27 @@ const SocialContainer = styled.div`
   ul {
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
-    padding: 0.65rem;
-    border-radius: 9999px;
-    background: rgba(15, 23, 42, 0.82);
-    backdrop-filter: blur(10px);
-    border: 1px solid rgba(30, 41, 59, 0.9);
+    gap: 0.5rem;
+    padding: 0.5rem;
+    border-radius: 8px;
+    background: #151B1C;
+    border: 1px solid #222C2E;
   }
 
   a {
-    width: 38px;
-    height: 38px;
-    border-radius: 9999px;
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.2rem;
-    color: #94a3b8;
-    transition: color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+    font-size: 1.1rem;
+    color: #95A3A6;
+    transition: color 0.2s ease, background-color 0.2s ease;
 
     &:hover {
-      color: #22c55e;
-      background: rgba(34, 197, 94, 0.12);
-      transform: translateY(-1px);
+      color: #38A39D;
+      background: #132626;
     }
   }
 `;
